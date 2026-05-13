@@ -55,5 +55,5 @@ Cloud / DevOps Engineer 🚀
 
 ## Connect With Me
 
-* LinkedIn: [Add your LinkedIn]
+* LinkedIn: https://www.linkedin.com/in/lekhith-krishna
 * GitHub: You're already here 😄
